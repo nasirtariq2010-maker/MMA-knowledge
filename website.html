@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mixed martial arts</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <style>
+        .muscle fibers {
+            border-collapse: collapse;
+            width: 100%;
+            font-family: sans-serif;
+            font-size: 14px;
+            margin: 20px 0;
+        }
+        th, td {
+            border: 1px solid #0d0303;
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #000000;
+            color: white;      
+        }
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+    </style>
+    <h1>Mixed Martial Arts</h1>
+    <p>Welcome to the world of Mixed Martial Arts!</p>
+    <p>Learn about different fighting styles and techniques</p>
+    <p>We are going to discuss the various aspects of Mixed Martial Arts</p>
+    <table class="muscle fibers">
+        <tr>
+            <th>Feature</th>
+            <th>Type I (Slow-Twitch)</th>
+            <th>Type II (Fast-Twitch)</th>
+        </tr>
+        <tbody>
+            <tr>
+                <td class="feature"><strong>Contraction Speed</strong></td>
+                <td class="muscle fiber type">Slow</td>
+                <td>Fast</td>
+            </tr>
+            <tr>
+                <td><strong>Fatigue resistance</strong></td>
+                <td>High (endurance)</td>
+                <td>Low (gets tired quickly)</td>
+            </tr>
+            <tr>
+                <td><strong>Energy system</strong></td>
+                <td>Aerobic (uses oxygen for energy)</td>
+                <td>Anaerobic (does not use oxygen for energy)</td>
+            </tr>
+            <tr>
+                <td><strong>Best Activities</strong></td>
+                <td>Marathon running, cycling, swimming</td>
+                <td>Sprinting, heavy weight lifting, jumping</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <p>In conclusion, understanding the differences between Type I and Type II muscle fibers will help athlets 
+        train better beucase they know which type of muscle fibers their body is adapted too so they will minimize their 
+        disadvantages and maximize their advantages and this is possible by knowing which muscle fibers their body id adapted
+         too and will directly and indirectly affect their perfomnce in mma  
+    </p>
+
+    <table>
+        <tr>
+            <th>Stance types (lead foot)</th>
+            <th>Characteristics</th>
+            <th>Training Recommendations</th>
+        </tr>
+        <tbody>
+            <tr>
+                <td><strong>Type I (Slow-Twitch)</strong></td>
+                <td>High endurance, low power output, fatigue-resistant</td>
+                <td>Focus on aerobic exercises, long-duration training, and endurance-based activities</td>
+            </tr>
+            <tr>
+                <td><strong>Type II (Fast-Twitch)</strong></td>
+                <td>Low endurance, high power output, fatigues quickly</td>
+                <td>Incorporate anaerobic exercises, short bursts of high-intensity training, and strength-based activities</td>
+            </tr>
+            <tr>
+                <td><strong>Type IIx (Fast-Twitch, High Power)</strong></td>
+                <td>low stamina, Strong in the 1,2 rounds, starts fatiguing after 2nd round</td>
+                <td>to exerecise this you have to focus on fast plyometric exercises like <strong>box</strong> jumps with one foot or if possible with both feet and then each feet individually and </td>
+            </tr>
+        </tbody>
+
+
+        <div class="container">
+      <div class="screen active" id="start-screen">
+        <h1>Quiz Time!</h1>
+        <p>Test your knowledge with these fun questions</p>
+        <button id="start-btn">Start Quiz</button>
+      </div>
+
+      <div class="screen" id="quiz-screen">
+        <div class="quiz-header">
+          <h2 id="question-text">Question goes here</h2>
+          <div class="quiz-info">
+            <p>
+              Question <span id="current-question">1</span> of <span id="total-questions">5</span>
+            </p>
+
+            <p>Score: <span id="score">0</span></p>
+          </div>
+        </div>
+
+        <div id="answers-container" class="answers-container">
+          <!-- Answer buttons will be insterted here from our js code later at some point -->
+        </div>
+
+        <div class="progress-bar">
+          <div id="progress" class="progress"></div>
+        </div>
+      </div>
+
+      <div id="result-screen" class="screen">
+        <h1>Quiz Results</h1>
+        <div class="result-info">
+          <p>You scored <span id="final-score">0</span> out of <span id="max-score">5</span></p>
+
+          <div id="result-message">Good job!</div>
+        </div>
+        <button id="restart-btn">Restart Quiz</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
